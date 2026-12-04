@@ -2,7 +2,7 @@
 import { ref, reactive, computed, onMounted, onUnmounted } from 'vue';
 import { 
   RotateCcw, Plus, Share2, Settings, BookOpen, X, 
-  SlidersHorizontal, ShieldAlert, Sun, Moon, Radio 
+  SlidersHorizontal, ShieldAlert, Sun, Moon, Radio, Dices
 } from 'lucide-vue-next';
 import { useLiveGameStore } from '../stores/useLiveGameStore';
 import { useRecordStore } from '../stores/useRecordStore';
@@ -10,6 +10,7 @@ import LiveSettleModal from './LiveSettleModal.vue';
 import FanRuleManagerModal from './FanRuleManagerModal.vue';
 import { generateTableBill } from '../utils/formatters';
 import { calculateMinimalTransfers } from '../utils/settleDebts';
+import DiceRollerModal from './DiceRollerModal.vue';
 
 const emit = defineEmits(['switch-to-ledger']);
 const liveStore = useLiveGameStore();
@@ -20,6 +21,7 @@ const showSettingsModal = ref(false);
 const showFanRuleModal = ref(false);
 const showPenaltyModal = ref(false);
 const showBillModal = ref(false);
+const showDiceModal = ref(false);
 
 const isWakeLockActive = ref(false);
 let wakeLockSentinel: any = null;
@@ -269,6 +271,9 @@ const tableSeats = computed(() => {
       </div>
 
       <div class="flex items-center gap-2">
+        <button @click="showDiceModal = true; triggerHaptic('light')" class="btn-action text-amber-300 border-amber-500/30">
+          <Dices class="w-3.5 h-3.5" /> 擲骰
+        </button>
         <button @click="openPenaltyModal" class="btn-action text-rose-400 border-rose-500/30">
           <ShieldAlert class="w-3.5 h-3.5" /> 罰款
         </button>
@@ -575,6 +580,7 @@ const tableSeats = computed(() => {
 
     <FanRuleManagerModal v-if="showFanRuleModal" @close="showFanRuleModal = false" />
     <LiveSettleModal v-if="showSettleModal" @close="showSettleModal = false" />
+    <DiceRollerModal v-if="showDiceModal" @close="showDiceModal = false" />
   </div>
 </template>
 
