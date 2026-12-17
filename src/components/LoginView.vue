@@ -61,12 +61,12 @@ async function handleGoogleLogin() {
       <!-- 頂部品牌區 -->
       <div class="text-center mb-6">
         <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-table-800 border-2 border-gold-500/40 shadow-xl shadow-gold-500/10 mb-3">
-          <span class="text-3xl">🀄</span>
+          <img src="/logo.png" alt="發財麻將 Logo" class="w-full h-full object-contain" />
         </div>
         <h1 class="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-amber-300">
-          台灣麻將實戰助理
+          我的麻將助理
         </h1>
-        <p class="text-xs text-gray-400 mt-1">十六張即時計分 · 個人雀歷帳本 · 雲端數據同步</p>
+        <p class="text-xs text-gray-400 mt-1">十六張即時計分 · 個人雀歷帳本 </p>
       </div>
 
       <!-- 主卡片 -->

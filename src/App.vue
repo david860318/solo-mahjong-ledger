@@ -157,8 +157,11 @@ function handleFileImport(e: Event) {
     <!-- Header -->
     <header class="flex flex-wrap items-center justify-between gap-4 mb-6">
       <div>
-        <h1 class="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-amber-300 flex items-center gap-2">
-          🀄 台灣麻將助理
+        <h1 class="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-amber-300 flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-white/95 p-0.5 shadow-md border border-gold-500/50 shrink-0">
+            <img src="/logo.png" alt="發財" class="w-full h-full object-contain" />
+          </span>
+          我的麻將助理
         </h1>
         <p class="text-xs text-gray-400 mt-0.5">十六張即時牌桌計分與個人雀歷記帳本</p>
       </div>
