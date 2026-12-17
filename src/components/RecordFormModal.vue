@@ -27,11 +27,11 @@ const currentIso = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toI
 
 const form = reactive({
   date: currentIso,
-  baseScore: 100,
-  pointScore: 30,
+  baseScore: 50,
+  pointScore: 20,
   rounds: 1,
   amount: 0,
-  location: '朋友家',
+  location: '師大',
   tags: [] as string[],
   notes: ''
 });
