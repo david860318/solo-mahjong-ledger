@@ -20,7 +20,7 @@ const PRESET_STAKES = [
 ];
 
 const QUICK_TAGS = ['自摸', '放槍多', '門清', '大三元', '連莊高', '被包自摸', '清一色', '天聽/地聽', '嚦咕嚦咕'];
-const COMMON_LOCATIONS = ['朋友家', '西門雀莊', '自家客廳', '信義電動桌'];
+const COMMON_LOCATIONS = ['師大', '公館one桌遊', '家', '大舅家'];
 
 const now = new Date();
 const currentIso = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
